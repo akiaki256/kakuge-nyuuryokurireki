@@ -1,7 +1,6 @@
 {
   "debounce_ms": 3,
   "unstable_ms": 27,
-  "max_history": 19,
   "window_width": 280,
   "window_height": 720,
   "icon_size": 40,
