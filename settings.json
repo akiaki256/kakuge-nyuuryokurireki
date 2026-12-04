@@ -1,0 +1,10 @@
+{
+  "debounce_ms": 3,
+  "unstable_ms": 27,
+  "max_history": 19,
+  "window_width": 280,
+  "window_height": 720,
+  "icon_size": 40,
+  "background_color": [80, 80, 80],
+  "line_separator_color": [100, 100, 100]
+}

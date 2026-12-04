@@ -1,0 +1,17 @@
+# このPCだけで使うもの(配布物、過去のソース、素材)
+_local/
+
+# 実行時に作られる個人の割り当て設定
+config.json
+
+# 仮想環境・キャッシュ・エディタ設定
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+
+# ビルド
+build/
+dist/
+*.spec
+*.exe
